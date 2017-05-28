@@ -1,5 +1,5 @@
 ## GOALS
-As far as possible autoamte the following processes:
+As far as possible automate the following processes:
 * Compare newly downloaded media files against a friend’s Trakt.tv watchlist
 * If a match is found, add file to Handbrake watch folder (using symlinks if possible, to reduce file duplication)
 * Schedule Handbrake to process the watch folder overnight, using a custom preset
@@ -15,11 +15,12 @@ This project is aiming to automate an existing manual workflow to convert and di
 ## REQUIREMENTS
 |#|User story title|User story description|Priority|Notes|
 |-|----------------|------------------------------------------------------|--------|----------|
-|1|Check trakt and add to HandBrake|As a user, I want newly downloaded media files that are also on my friend's trakt watchlist to be added to the HandBrake watch folder, so they can be converted to a smaller file size automatically|Must have| |
-|2|Scheduled HandBrake processing|As a user, I want HandBrake to convert all files in the watch folder overnight using settings to suit my friends requirements, so I don't have to manually start the processing.|Must have|Use custom preset: Mathias_MKV_720p30.json|
-|3|Auto-move to USB drive|As a user, I want to plugin my USB drive and automatically have all converted media files moved to it, so I don't have to manually manage files.|Should have|Move files to "from unRAID" folder|
-|4|Auto-move from USB drive|As a user, I want all existing media files on the USB drive to be moved to a dedicated folder on unRAID, so I don't have to manually manage files.|Should have|Exclude folder "from unRAID"|
-|5|File move notification|As a user, I want the system to unmount the USB drive and notify me when all files in the HandBrake output folder have been moved.|Should have| |
+|1|Check download against trakt|As a user, I want the system to check newly downloaded media files against my friend's trakt watchlist, so mathces can be automatically identified|Must have| |
+|2|Handbrake conversion|As a user, I want matching trakt media files to be added to the HandBrake watch folder, so they can be converted to a smaller files size automatically.|Must have|Use symlinks with docker folder mapping considerations|
+|3|Scheduled HandBrake processing|As a user, I want HandBrake to convert all files in the watch folder overnight using settings to suit my friends requirements, so I don't have to manually start the processing.|Must have|Use custom preset: Mathias_MKV_720p30.json|
+|4|Auto-move to USB drive|As a user, I want to plug my USB drive into the server and automatically have all converted media files moved to it, so I don't have to manually manage files.|Should have|Move files to "from unRAID" folder|
+|5|Auto-move from USB drive|As a user, I want all existing media files on the USB drive to be moved to a dedicated folder on the server when it's plugged in, so I don't have to manually manage files.|Should have|Exclude folder "from unRAID"|
+|6|File move notification|As a user, I want the system to unmount the USB drive and notify me when all files in the HandBrake output folder have been moved.|Should have| |
 
 ## ASSUMPTIONS
 The automated workflow will run on a server using unRAID OS. Various dockers and plug-ins will be used and needs to be installed:
