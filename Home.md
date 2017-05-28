@@ -12,9 +12,12 @@
 This project is aiming to automate an existing manual workflow to convert and distribute new media files from an unRAID server to a friend’s USB stick. This is currently a primarily manual process, this project should make it as hands-off as possible. Because I'm lazy.
 
 ## REQUIREMENTS
-#|User story title|User story description|Priority|Notes|
--|----------------|----------------------|--------|-----|
-1|test|test|Must have|note test|
+|#|User story title|User story description|Priority|Notes|
+|-|----------------|----------------------|--------|-----|
+|1|Check trakt and add to HandBrake|As a user, I want newly downloaded movies that are also on my friend's trakt wathclist to be added to the HandBrake watch folder, so they can be converted to a smaller file size|Must have| |
+|2|Scheduled HandBrake processing|As a user, I want HandBrake to convert all files in the watch folder overnight using settings to suit my friends requirements.|Must have|Use custom preset: Mathias_MKV_720p30.json |
+
+
 
 ## ASSUMPTIONS
 The automated workflow will run on a server using unRAID OS. Various dockers and plug-ins will be used and needs to be installed:
