@@ -1,0 +1,1 @@
+![flowchart]( https://github.com/jorgenjanssonlee/Auto-convert-and-distribute-media-files/blob/master/Copy-to-from-USB-and-notify%20flowchart.png )
