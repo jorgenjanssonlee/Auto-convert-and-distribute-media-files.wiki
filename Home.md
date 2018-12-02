@@ -1,12 +1,12 @@
 ## GOALS
 As far as possible automate the following processes:
-* Compare newly downloaded media files against a friend’s Trakt.tv watchlist
+* Periodically compare downloaded media files against a friend’s Trakt.tv watchlist
 * If a match is found, add file to Handbrake watch folder (using symlinks if possible, to reduce file duplication)
 * Schedule Handbrake to process the watch folder overnight, using a custom preset
 * Remove files from watch folder after successful processing
 * When friend’s USB stick is plugged in to unRAID server:
   * Move all files in root of USB to unRAID temp folder
-  * Move all files in HandBrake output folder to USB folder “from handbrake”
+  * Move all files in HandBrake output folder to USB folder “from <username>”
   * Eject USB stick and send email notification
 
 ## BACKGROUND AND STRATEGIC FIT
@@ -15,7 +15,7 @@ This project is aiming to automate an existing manual workflow to convert and di
 ## REQUIREMENTS
 |#|User story title|User story description|Priority|Notes|Trello card|
 |-|----------------|------------------------------------------------------|----|----|-----|
-|1|Check download against trakt|As a user, I want the system to check newly downloaded media files against my friend's trakt watchlist, so mathces can be automatically identified|Must have| |https://trello.com/c/P7Nd0wzd|
+|1|Check download against trakt|As a user, I want the system to periodically check downloaded media files against my friend's trakt watchlist, so matches can be automatically identified|Must have| |https://trello.com/c/P7Nd0wzd|
 |2|Add to Handbrake watch folder|As a user, I want matching trakt media files to be added to the HandBrake watch folder, so they can be converted to a smaller files size automatically.|Must have||https://trello.com/c/tEChy5ez|
 |3|Scheduled HandBrake processing|As a user, I want HandBrake to convert all files in the watch folder overnight using settings to suit my friends requirements, so I don't have to manually start the processing.|Must have||https://trello.com/c/15QuU7DI|
 |4|Auto-move to USB drive|As a user, I want to plug my USB drive into the server and automatically have all converted media files moved to it, so I don't have to manually manage files.|Should have|Move files to "from unRAID" folder|https://trello.com/c/dE6RdEoi|
